@@ -1,0 +1,4 @@
+
+mv minecraftplayermanager.blueprint /var/www/pterodactyl
+cd
+echo Nebula Sucessfully Come to pterodactyl Directyl
